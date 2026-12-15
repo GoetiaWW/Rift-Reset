@@ -1,8 +1,8 @@
 # Rift Reset
 
-**By Dev.Goetia**  ·  Windows 10 and 11  ·  Version 1.2.2
+**By Dev.Goetia**  ·  Windows 10 and 11  ·  Version 1.3.0
 
-**[Download Rift Reset for Windows](https://github.com/Moealdh/Rift-Reset/releases/download/v1.2.2/Rift-Reset-1.2.2-Windows.zip)** · [Offline guide](https://github.com/Moealdh/Rift-Reset/releases/download/v1.2.2/Rift-Reset-Guide.txt) · [All releases](https://github.com/Moealdh/Rift-Reset/releases)
+**[Download Rift Reset for Windows](https://github.com/Moealdh/Rift-Reset/releases/download/v1.3.0/Rift-Reset-1.3.0-Windows.zip)** · [Offline guide](https://github.com/Moealdh/Rift-Reset/releases/download/v1.3.0/Rift-Reset-Guide.txt) · [All releases](https://github.com/Moealdh/Rift-Reset/releases)
 
 League of Legends won’t reopen after a Vanguard error? **Close all** automatically finds and closes the selected League and Riot Client processes in one click. You can skip the manual steps in Task Manager. Rift Reset leaves Riot Vanguard alone. Reopen League yourself when you’re ready.
 
@@ -19,9 +19,9 @@ For **[VAN 59](https://support.riotgames.com/en-us/riot/performance/error-van-59
 
 1. [Download and open Rift Reset](#download-and-install). Choose the screen where you want the window.
 2. Click the **down arrow** if the icons are hidden. Keep **League** and **Riot Client** on the list. Use the **+** button to restore either one if it’s missing.
-3. Click the small **×** on any other app you want to leave running. For a League and Riot reset, the list should show just **League** and **Riot Client**.
+3. Hover over any app you want to leave running and click the white **×** beside it. For a League and Riot reset, the list should show just **League** and **Riot Client**.
 4. Click **Close all** once. Wait for **All selected apps closed** or **Selected apps are already closed**.
-5. A green circle fills the button and a white check confirms that the selected processes are closed. Click the check to dismiss it, or let it clear after 18 seconds. It also clears if a selected app starts again or you edit the list. Open **Riot Client** yourself, then launch **League of Legends**. Reopen any companion apps you need.
+5. A green circle fills the button and a white check confirms that the selected processes are closed. The button automatically turns gold again in about 2½ seconds. Click the check to dismiss it sooner. It also clears if a selected app starts again or you edit the list. Open **Riot Client** yourself, then launch **League of Legends**. Reopen any companion apps you need.
 
 **If the error comes back**, follow the remaining steps for your code in Riot’s guide. [Contact Riot Support](https://support.riotgames.com/en-us/riot/tickets/submit) if it persists or isn’t listed.
 
@@ -31,7 +31,7 @@ For **[VAN 59](https://support.riotgames.com/en-us/riot/performance/error-van-59
 
 You need Windows 10 or 11 with .NET Framework 4.8 or later.
 
-1. [Download the Windows ZIP](https://github.com/Moealdh/Rift-Reset/releases/download/v1.2.2/Rift-Reset-1.2.2-Windows.zip). On the [release page](https://github.com/Moealdh/Rift-Reset/releases/tag/v1.2.2), expand **Assets** and select **Rift-Reset-1.2.2-Windows.zip**. GitHub’s automatic **Source code** archives do not contain the app.
+1. [Download the Windows ZIP](https://github.com/Moealdh/Rift-Reset/releases/download/v1.3.0/Rift-Reset-1.3.0-Windows.zip). On the [release page](https://github.com/Moealdh/Rift-Reset/releases/tag/v1.3.0), expand **Assets** and select **Rift-Reset-1.3.0-Windows.zip**. GitHub’s automatic **Source code** archives do not contain the app.
 2. Open **Downloads** in File Explorer. [Check the ZIP](#verify-your-download) before running anything. The app and installer are unsigned, so Windows may show a warning.
 3. Right-click the ZIP, select **Extract All**, then **Extract**. Open the extracted folder.
 4. Choose **one** way to run Rift Reset.
@@ -50,23 +50,32 @@ Both versions have the same features and share your saved list on this Windows a
 | --- | --- |
 | ![Monitor chooser with Left, Main and Right screens](./Monitor%20selection.png) | ![Rift Reset with five selected apps and the Close all button](./Rift%20Reset.png) |
 
+<details>
+<summary>Watch the new controls in action</summary>
+
+![Rift Reset showing a hover-only remove control, the compact count, and the green confirmation returning to gold](./Rift%20Reset%20preview.gif)
+
+This preview uses test apps. Long pauses have been shortened.
+
+</details>
+
 Only one Rift Reset window stays open per Windows session. Opening the installed or portable app again brings back the same window.
 
 The monitor chooser appears on the screen with your pointer each time you open or restore the app. Click the monitor you want, even if you only have one. Minimize and restore to choose again. Rift Reset stays on top of other apps and steps behind League when the game or League client has focus.
 
-**Resize the window** by moving your pointer over the title bar. Drag the gold slider left or right to preview the percentage. Release it to resize smoothly. The range is 75% to 200%, limited by the available screen space. Scroll over the slider for 5% steps. Click the percentage to return to 100%. The app remembers your choice.
+**Resize the window** by moving your pointer over the title bar. Drag the gold slider left or right to preview the percentage. Release it to resize smoothly. The slider snaps to **75%, 100%, 125%, 150%, 175% and 200%**. Your screen space limits the largest available size. Scroll over the slider to move one step at a time. Click the percentage to return to 100%. The app remembers your choice.
 
 The default list includes **League of Legends** (including PBE), **Riot Client**, **Blitz**, **Porofessor Standalone** and **Archon App**. Closing the shared Riot Client may interrupt launcher features for other Riot games.
 
 | Control | What it does |
 | --- | --- |
-| **+** | Restore a removed default or pick an open desktop app. Use **Browse…** to choose a local `.exe`. Click **Back** or press **Esc** to cancel. |
-| **× on an icon** | Remove the app from the saved list. The app keeps running. Hover over an icon to see the full name or file path. |
+| **+** | Restore a removed default or pick an open desktop app. Use **Browse…** to choose a local `.exe`. Click the **left arrow** or press **Esc** to cancel. |
+| **× beside an icon** | Hover over an app or tab to its remove control. Click the white × to remove it from the list. The app keeps running. |
 | **Up / down arrow** | Hide or show the app icons. Hidden apps stay selected. The lower panel slides down before the icons pop into view one by one. Scroll to see additional rows. |
-| **Close all** | Force-close the selected processes in your current Windows session. For a custom EXE this includes every running copy at that exact path. Nothing relaunches automatically. |
+| **Close all** | The power symbol rotates while Rift Reset checks for remaining processes. It force-closes the selected processes in your current Windows session. For a custom EXE this includes every running copy at that exact path. Nothing relaunches automatically. |
 | **– / × in the title bar** | Minimize or exit Rift Reset. Neither button triggers a reset. |
 
-When icons are hidden, the **selected** count shows how many apps will be targeted. The number under the button counts running processes. One app can have several processes.
+When icons are hidden, the **app** count between the arrows shows how many apps will be targeted. The number under the button counts running processes. One app can have several processes.
 
 ## Troubleshooting
 
@@ -85,13 +94,13 @@ When icons are hidden, the **selected** count shows how many apps will be target
 In File Explorer, open the folder containing the downloaded ZIP. Click the address bar, type `powershell` and press **Enter**. Run this command.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Rift-Reset-1.2.2-Windows.zip" | Format-List Hash
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Rift-Reset-1.3.0-Windows.zip" | Format-List Hash
 ```
 
-Compare the full hash with the value below. Uppercase and lowercase letters are equivalent. If the values differ, do not run the files. Download a fresh copy from the [official release](https://github.com/Moealdh/Rift-Reset/releases/tag/v1.2.2).
+Compare the full hash with the value below. Uppercase and lowercase letters are equivalent. If the values differ, do not run the files. Download a fresh copy from the [official release](https://github.com/Moealdh/Rift-Reset/releases/tag/v1.3.0).
 
 ```text
-7974c385965e0dbde54d411b0d012816b0686f63f23e08b8d231068932dee983
+85d396c4505fc43531e3b1f936e3512c37be11c147331e255429a99fcc86d85a
 ```
 
 ## Settings, updates and removal
