@@ -1,6 +1,8 @@
 <p align="center">
   <a name="rift-reset"></a>
   <picture>
+    <source media="(prefers-reduced-motion: no-preference) and (max-width: 620px), (prefers-reduced-motion: no-preference) and (min-width: 768px) and (max-width: 940px)" srcset="https://raw.githubusercontent.com/GoetiaWW/Rift-Reset/main/assets/rift-reset-mobile.webp">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/GoetiaWW/Rift-Reset/main/assets/rift-reset.webp">
     <source media="(max-width: 620px), (min-width: 768px) and (max-width: 940px)" srcset="https://raw.githubusercontent.com/GoetiaWW/Rift-Reset/main/assets/rift-reset-mobile.png">
     <img src="./assets/rift-reset.png" width="100%" alt="Rift Reset — By Dev.Goetia">
   </picture>
