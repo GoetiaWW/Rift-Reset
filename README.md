@@ -2,7 +2,7 @@
 
 **By Dev.Goetia**  ·  Windows 10 and 11  ·  Version 1.3.0
 
-**[Download Rift Reset for Windows](https://github.com/Moealdh/Rift-Reset/releases/download/v1.3.0/Rift-Reset-1.3.0-Windows.zip)** · [Offline guide](https://github.com/Moealdh/Rift-Reset/releases/download/v1.3.0/Rift-Reset-Guide.txt) · [All releases](https://github.com/Moealdh/Rift-Reset/releases)
+**[Download Rift Reset for Windows](https://github.com/GoetiaWW/Rift-Reset/releases/download/v1.3.0/Rift-Reset-1.3.0-Windows.zip)** · [Offline guide](https://github.com/GoetiaWW/Rift-Reset/releases/download/v1.3.0/Rift-Reset-Guide.txt) · [All releases](https://github.com/GoetiaWW/Rift-Reset/releases)
 
 League of Legends won’t reopen after a Vanguard error? **Close all** automatically finds and closes the selected League and Riot Client processes in one click. You can skip the manual steps in Task Manager. Rift Reset leaves Riot Vanguard alone. Reopen League yourself when you’re ready.
 
@@ -31,7 +31,7 @@ For **[VAN 59](https://support.riotgames.com/en-us/riot/performance/error-van-59
 
 You need Windows 10 or 11 with .NET Framework 4.8 or later.
 
-1. [Download the Windows ZIP](https://github.com/Moealdh/Rift-Reset/releases/download/v1.3.0/Rift-Reset-1.3.0-Windows.zip). On the [release page](https://github.com/Moealdh/Rift-Reset/releases/tag/v1.3.0), expand **Assets** and select **Rift-Reset-1.3.0-Windows.zip**. GitHub’s automatic **Source code** archives do not contain the app.
+1. [Download the Windows ZIP](https://github.com/GoetiaWW/Rift-Reset/releases/download/v1.3.0/Rift-Reset-1.3.0-Windows.zip). On the [release page](https://github.com/GoetiaWW/Rift-Reset/releases/tag/v1.3.0), expand **Assets** and select **Rift-Reset-1.3.0-Windows.zip**. GitHub’s automatic **Source code** archives do not contain the app.
 2. Open **Downloads** in File Explorer. [Check the ZIP](#verify-your-download) before running anything. The app and installer are unsigned, so Windows may show a warning.
 3. Right-click the ZIP, select **Extract All**, then **Extract**. Open the extracted folder.
 4. Choose **one** way to run Rift Reset.
@@ -97,17 +97,17 @@ In File Explorer, open the folder containing the downloaded ZIP. Click the addre
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\Rift-Reset-1.3.0-Windows.zip" | Format-List Hash
 ```
 
-Compare the full hash with the value below. Uppercase and lowercase letters are equivalent. If the values differ, do not run the files. Download a fresh copy from the [official release](https://github.com/Moealdh/Rift-Reset/releases/tag/v1.3.0).
+Compare the full hash with the value below. Uppercase and lowercase letters are equivalent. If the values differ, do not run the files. Download a fresh copy from the [official release](https://github.com/GoetiaWW/Rift-Reset/releases/tag/v1.3.0).
 
 ```text
-85d396c4505fc43531e3b1f936e3512c37be11c147331e255429a99fcc86d85a
+b809d77f3a579f7d3be4d6b5f05d64d249f0efd05b69acd168d95a59bf40947e
 ```
 
 ## Settings, updates and removal
 
 - **Saved choices** stay on this PC in `%LOCALAPPDATA%\Dev.Goetia\Rift Reset\apps.txt`. The file is created when you change the list. The window size is saved separately in `apps.size` in the same folder.
 - **Restore the original five apps** by exiting Rift Reset, opening `%LOCALAPPDATA%\Dev.Goetia\Rift Reset` in File Explorer and renaming `apps.txt` to `apps-old.txt`. Open Rift Reset again. If the file is missing, the default list is already in use.
-- **Update** by closing Rift Reset, downloading the [latest release](https://github.com/Moealdh/Rift-Reset/releases/latest) and extracting it. Run the new MSI for an installed copy or replace the portable EXE in its original folder.
+- **Update** by closing Rift Reset, downloading the [latest release](https://github.com/GoetiaWW/Rift-Reset/releases/latest) and extracting it. Run the new MSI for an installed copy or replace the portable EXE in its original folder.
 - **Uninstall** an installed copy from **Windows Settings → Apps → Installed apps** or **Apps & features**. For a portable copy, close it and delete its extracted files. Your saved list and window size remain unless you remove those files separately.
 
 ---
