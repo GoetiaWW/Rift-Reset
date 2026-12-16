@@ -17,9 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GoetiaWW/Rift-Reset/releases/download/v1.3.0/Rift-Reset-1.3.0-Windows.zip">
-    <img src="./assets/download.png" width="236" alt="Download for Windows">
-  </a>
+  <a href="https://apps.microsoft.com/detail/9PNW2PQ22M0P"><img width="252" src="./assets/microsoft-store.png" alt="Get Rift Reset from Microsoft Store"></a>
+  <a href="https://github.com/GoetiaWW/Rift-Reset/releases/download/v1.3.0/Rift-Reset-1.3.0-Windows.zip"><img width="252" src="./assets/github-download.png" alt="Download the Rift Reset Windows ZIP from GitHub"></a>
   <br>
   Windows 10 &amp; 11 &nbsp; · &nbsp; <a href="https://github.com/GoetiaWW/Rift-Reset/releases/tag/v1.3.0">v1.3.0</a>
 </p>
@@ -40,7 +39,15 @@
 
 ## Download and install
 
-Rift Reset runs on Windows 10 and 11 with .NET Framework 4.8 or later. The ZIP includes a portable app, an installer and an offline guide.
+Rift Reset runs on Windows 10 and 11 with .NET Framework 4.8 or later. Choose one download.
+
+### Microsoft Store
+
+Open [Rift Reset in Microsoft Store](https://apps.microsoft.com/detail/9PNW2PQ22M0P), select **Download** and follow the prompts. Launch **Rift Reset** from Start. The Store version supports x64 PCs running Windows 10 (build 19041 or later) or Windows 11.
+
+### GitHub ZIP
+
+Use the ZIP for a portable copy, an MSI installer and an offline guide.
 
 1. **[Download the Windows ZIP](https://github.com/GoetiaWW/Rift-Reset/releases/download/v1.3.0/Rift-Reset-1.3.0-Windows.zip).** If you’re on the [release page](https://github.com/GoetiaWW/Rift-Reset/releases/tag/v1.3.0), open **Assets** and choose **Rift-Reset-1.3.0-Windows.zip**. The automatic **Source code** archives don’t contain the app.
 2. **[Verify the download](#verify-your-download).** The EXE and installer are unsigned, so Windows may show a warning.
@@ -101,7 +108,7 @@ Hover over the title bar to reveal the gold slider. Drag to preview a size, then
 
 The available sizes are **75%, 100%, 125%, 150%, 175% and 200%**, limited by your screen space. Rift Reset remembers your choice.
 
-Rift Reset stays on top of other apps and steps behind League when the game or client has focus. Opening either copy again brings back the same window in your Windows session. The title bar’s **–** and **×** minimize or exit without resetting anything.
+Rift Reset stays on top of other apps and steps behind League when the game or client has focus. Opening Rift Reset again brings back the same window in your Windows session. The title bar’s **–** and **×** minimize or exit without resetting anything.
 
 </details>
 
@@ -122,8 +129,8 @@ Use **+** to add at least one app. **Close all** stays disabled while the list i
 **Selected apps are already closed**  
 Rift Reset found no matching processes. Check the list. If League and Riot Client are selected, you can open Riot Client and launch League.
 
-**Some processes could not be verified** or **Some may still be open**  
-Close the remaining app normally and check Task Manager. If the app runs as administrator and you’ve [verified your download](#verify-your-download), right-click Rift Reset and choose **Run as administrator**. Leave Vanguard alone.
+**Some processes could not be verified** or **Some apps may still be open**<br>
+Close the remaining app normally and check Task Manager. Leave Vanguard alone. If the app runs as administrator and you use the GitHub version, [verify the ZIP](#verify-your-download) before choosing **Run as administrator** on Rift Reset.
 
 <details>
 <summary><strong>Missing files, unexpected folders or apps you can’t add</strong></summary>
@@ -137,7 +144,7 @@ Close the remaining app normally and check Task Manager. If the app runs as admi
 
 ## Verify your download
 
-Open the folder containing the ZIP in File Explorer. Click the address bar, type `powershell` and press **Enter**. Run this command.
+This check applies only to the **GitHub ZIP**. Open the folder containing the ZIP in File Explorer. Click the address bar, type `powershell` and press **Enter**. Run this command.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\Rift-Reset-1.3.0-Windows.zip" | Format-List Hash
@@ -152,6 +159,10 @@ b809d77f3a579f7d3be4d6b5f05d64d249f0efd05b69acd168d95a59bf40947e
 If the hashes differ, **do not run the files**. Download a fresh copy from the [official release](https://github.com/GoetiaWW/Rift-Reset/releases/tag/v1.3.0).
 
 ## Settings, updates and removal
+
+**Microsoft Store.** Get updates through Microsoft Store. To uninstall Rift Reset and remove its packaged settings, open Windows **Settings → Apps** and select **Rift Reset → Uninstall**.
+
+### GitHub versions
 
 <details>
 <summary><strong>Find your settings or restore the original five apps</strong></summary>
