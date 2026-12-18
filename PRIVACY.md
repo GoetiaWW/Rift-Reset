@@ -1,6 +1,6 @@
 # Rift Reset privacy policy
 
-**By Dev.Goetia** · Windows desktop app · Version 1.3.0
+**By Dev.Goetia** · Windows desktop app · Version 1.4.0
 
 Rift Reset runs on your PC. It has no account system, advertising, analytics or crash reporting. The app does not send your app list, process details or settings to Dev.Goetia or other parties.
 
@@ -9,6 +9,8 @@ Rift Reset runs on your PC. It has no account system, advertising, analytics or 
 While open, Rift Reset checks local process names, identifiers, Windows sessions and executable paths to identify selected apps. It reads window information to display open apps and to keep its window behind League when relevant. It reads display sizes and the pointer position to place the monitor picker. It reads installed-app entries and icon files to show app icons.
 
 Clicking **Close all** tells the app to force-close matching processes in your Windows session. Closing a process can discard unsaved work. Rift Reset does not keep a history of processes it closed.
+
+**Start League** and **Restart League** use local Riot installation records and the launcher's digital signature to locate Riot Client. They ask Riot Client to open the live version of League of Legends. **Restart League** first checks for running games and force-closes the League and Riot clients when safe to proceed. These commands do not send Riot Client your selected app list or saved preferences. Rift Reset does not request your Riot account credentials. Riot Client handles sign-in, updates and its own network connections.
 
 ## What stays on your device
 
