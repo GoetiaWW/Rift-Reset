@@ -82,14 +82,14 @@ Both League buttons work even with an empty list. Rift Reset checks the installe
 
 If League won’t reopen, note the full **VAN code** and check [Riot’s error guide](https://support.riotgames.com/en-us/riot/performance/vanguard-error-codes). For [VAN 59](https://support.riotgames.com/en-us/riot/performance/error-van-59), Riot recommends restarting Riot Client first. If the client is stuck, Rift Reset can close its processes without a trip to Task Manager.
 
-- **To restart just League and Riot Client**, choose **Restart League**. It leaves Blitz, Porofessor and Archon open even if you selected them for **Close all**.
+- **To restart just League and Riot Client**, choose **Restart League**. Your other apps stay open, including those selected for **Close all**.
 - **To close other apps too**, review the icons and include **League** and **Riot Client**. Choose **Close all** and wait for confirmation. Select **Start League** or reopen League through Riot Client yourself. Reopen companion apps as needed.
 
 **Vanguard excluded** means Rift Reset skips Vanguard. It doesn’t check or repair Vanguard, change Windows security settings or replace a required PC restart. Other errors, such as [VAN 57](https://support.riotgames.com/en-us/riot/performance/error-van-57), have different steps. If the error returns, follow the instructions for your code or [contact Riot Support](https://support.riotgames.com/en-us/riot/tickets/submit).
 
 ## Choose apps
 
-The default list includes **League of Legends** (including PBE), **Riot Client**, **Blitz**, **Porofessor Standalone** and **Archon App**. Closing Riot Client can interrupt launcher features for other Riot games.
+The default list includes **League of Legends** (including PBE), **Riot Client** and three companion apps. Closing Riot Client can interrupt launcher features for other Riot games.
 
 - **Add an app.** Click **+** to restore a default app, pick an open desktop app or use **Browse…** for a local `.exe`. Click the back arrow or press **Esc** to cancel.
 - **Remove an app.** Hover over its icon or press **Tab** until its **×** appears. Select the **×** to take it off the list. The app stays open.
